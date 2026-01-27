@@ -1,0 +1,7 @@
+{
+  "name": "Jobstep Recruitment Agent",
+  "description": "Virtual recruitment assistant for Bosnian automotive mechanics applying for A.T.U positions in Germany. Powered by Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
